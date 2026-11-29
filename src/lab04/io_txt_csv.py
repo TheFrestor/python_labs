@@ -46,3 +46,8 @@ def write_csv(rows: list[tuple | list], path: str | Path, header: tuple[str, ...
             writer.writerow(header)
 
         writer.writerows(rows)
+"""
+text = read_text("data/lab04/input.txt") 
+write_csv([("word", "count"), ("test", 3)], "data/lab04/test.csv")
+print(text)
+"""

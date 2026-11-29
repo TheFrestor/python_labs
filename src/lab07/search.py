@@ -23,9 +23,11 @@ def two_sum_brute(nums, target):
     return None 
 
 def two_sum_fast(nums, target):
-    find_dict = {}
+    f = {}
     for i in range(len(nums)):
         x = target - nums[i]
-        if x in find_dict: return find_dict[x],i
-        else: find_dict[nums[i]] = i
+        if x in f: return f[x],i
+        else: f[nums[i]] = i
     return None 
+
+assert two_sum_brute([2,7,11,15], 9) == two_sum_fast([2,7,11,15], 9)

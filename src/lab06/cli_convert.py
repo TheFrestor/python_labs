@@ -26,8 +26,8 @@ def main():
         if not input_path.is_file():
             raise FileNotFoundError(f"входной файл не найден: {input_path}")
 
-        if input_path.resolve() == output_path.resolve():
-            parser.error("входной и выходной файлы должны различаться")
+        # if input_path.resolve() == output_path.resolve():
+            # parser.error("входной и выходной файлы должны различаться")
 
         output_path.parent.mkdir(parents=True, exist_ok=True)
 

@@ -11,10 +11,10 @@ def json_to_csv(json_path: str, csv_path: str) -> None:
     """
     js = Path(json_path)
     cs = Path(csv_path)
-    if js.suffix.lower() != ".json":
-        raise ValueError("Ожидается файл .json")
-    if cs.suffix.lower() != ".csv":
-        raise ValueError("Ожидается файл .csv")
+    # if js.suffix.lower() != ".json":
+    #     raise ValueError("Ожидается файл .json")
+    # if cs.suffix.lower() != ".csv":
+    #     raise ValueError("Ожидается файл .csv")
     if not js.exists():
         raise FileNotFoundError("Указанный файл JSON не существует")
 
@@ -51,10 +51,10 @@ def csv_to_json(csv_path: str, json_path: str) -> None:
     """
     js = Path(json_path)
     cs = Path(csv_path)
-    if js.suffix.lower() != ".json":
-        raise ValueError("Ожидается файл .json")
-    if cs.suffix.lower() != ".csv":
-        raise ValueError("Ожидается файл .csv")
+    # if js.suffix.lower() != ".json":
+    #     raise ValueError("Ожидается файл .json")
+    # if cs.suffix.lower() != ".csv":
+    #     raise ValueError("Ожидается файл .csv")
     if not cs.exists():
         raise FileNotFoundError("Указанный файл CSV не существует")
 
@@ -70,10 +70,13 @@ def csv_to_json(csv_path: str, json_path: str) -> None:
     with js.open("w",encoding="utf-8") as f:
         json.dump(data,f,ensure_ascii=False, indent = 2)
     
-#csv_to_json("data/lab05/samples/people.csv", "data/lab05/out/people_from_csv.json")
+csv_to_json("data/lab05/samples/people.csv", "data/lab05/out/people_from_csv.json")
 
 #if __name__ == "__main__":
 #    csv_to_json(
 #        "data/lab05/samples/people.csv",
 #        "data/lab05/out/people_from_csv.json"
 #    )
+
+# cd /Users/denissmirnov/Desktop/code/python_labs/usr/local/bin/python3 -m src.lab05.ex01
+# /usr/local/bin/python3 -m src.lab05.ex01
