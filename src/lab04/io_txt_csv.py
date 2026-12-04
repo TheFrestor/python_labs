@@ -1,5 +1,5 @@
-import csv
 from pathlib import Path
+import csv
 
 def read_text(path: str | Path, encoding: str = "utf-8") -> str:
     """Читает всё содержимое файла и возвращает одной строкой.
